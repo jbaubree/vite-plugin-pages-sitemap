@@ -53,7 +53,7 @@ importers:
         version: 3.5.48(typescript@5.9.3)
       vue-router:
         specifier: ^4.3.2
-        version: 4.6.4(vue@3.5.48(typescript@5.9.3))
+        version: 4.6.5(vue@3.5.48(typescript@5.9.3))
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.0.4
@@ -72,7 +72,7 @@ importers:
         version: 5.4.21(@types/node@20.19.43)
       vite-plugin-pages:
         specifier: ^0.33.0
-        version: 0.33.3(@vue/compiler-sfc@3.5.48)(vite@5.4.21(@types/node@20.19.43))(vue-router@4.6.4(vue@3.5.48(typescript@5.9.3)))
+        version: 0.33.3(@vue/compiler-sfc@3.5.48)(vite@5.4.21(@types/node@20.19.43))(vue-router@4.6.5(vue@3.5.48(typescript@5.9.3)))
       vite-plugin-pages-sitemap:
         specifier: workspace:*
         version: link:..
@@ -2663,8 +2663,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  vue-router@4.6.4:
-    resolution: {integrity: sha512-Hz9q5sa33Yhduglwz6g9skT8OBPii+4bFn88w6J+J4MfEo4KRRpmiNG/hHHkdbRFlLBOqxN8y8gf2Fb0MTUgVg==}
+  vue-router@4.6.5:
+    resolution: {integrity: sha512-HBoGqixpB2ej1kI17NotdOatUdKIsi3yfOQ5vhwAhcoHk90+JtwtIy7MEeOqdPi1+npmQVMEu5F+Hvw+3TU48w==}
     peerDependencies:
       vue: ^3.5.0
 
@@ -5180,7 +5180,7 @@ snapshots:
       - supports-color
       - terser
 
-  vite-plugin-pages@0.33.3(@vue/compiler-sfc@3.5.48)(vite@5.4.21(@types/node@20.19.43))(vue-router@4.6.4(vue@3.5.48(typescript@5.9.3))):
+  vite-plugin-pages@0.33.3(@vue/compiler-sfc@3.5.48)(vite@5.4.21(@types/node@20.19.43))(vue-router@4.6.5(vue@3.5.48(typescript@5.9.3))):
     dependencies:
       '@types/debug': 4.1.12
       debug: 4.4.3(supports-color@5.5.0)
@@ -5195,7 +5195,7 @@ snapshots:
       yaml: 2.8.2
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.48
-      vue-router: 4.6.4(vue@3.5.48(typescript@5.9.3))
+      vue-router: 4.6.5(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - supports-color
 
@@ -5255,7 +5255,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-router@4.6.4(vue@3.5.48(typescript@5.9.3)):
+  vue-router@4.6.5(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       '@vue/devtools-api': 6.6.4
       vue: 3.5.48(typescript@5.9.3)
